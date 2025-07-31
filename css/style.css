@@ -19,8 +19,8 @@ body {
   background: #fafafa;
   color: gray; }
   body.menu-show {
-    overflow: hidden;
-    position: fixed;
+    /* overflow: hidden; */
+    /* position: fixed; */
     height: 100%;
     width: 100%; }
 

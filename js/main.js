@@ -1,9 +1,6 @@
 ;(function () {
 	
 	'use strict';
-
-
-
 	// iPad and iPod detection	
 	var isiPad = function(){
 		return (navigator.platform.indexOf("iPad") != -1);
@@ -27,7 +24,6 @@
 	};
 
 	var burgerMenu = function() {
-
 		$('.js-colorlib-nav-toggle').on('click', function(event) {
 			event.preventDefault();
 			var $this = $(this);
@@ -40,7 +36,28 @@
 					$('#colorlib-main-nav > .js-colorlib-nav-toggle').addClass('show');
 				}, 900);
 			}
-		})
+		});
+
+		// Add click event for navigation links to close the menu
+    $('#colorlib-main-nav ul li a').on('click', function(event) {
+        // Only prevent default if the link is a hash (anchor) link
+        if ($(this).attr('href').startsWith('#')) {
+            event.preventDefault(); // Prevent default only for anchor links
+        }
+        // Close the menu by removing classes
+        $('body').removeClass('menu-show');
+        $('#colorlib-main-nav > .js-colorlib-nav-toggle').removeClass('show');
+        
+        // If it's an anchor link, scroll to the section
+        if ($(this).attr('href').startsWith('#')) {
+            var target = $(this).attr('href');
+            if ($(target).length) {
+                $('html, body').animate({
+                    scrollTop: $(target).offset().top
+                }, 800); // Smooth scroll to the section
+            }
+        }
+    });
 	};
 
 	// Animations

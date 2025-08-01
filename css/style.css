@@ -19,7 +19,7 @@ body {
   background: #fafafa;
   color: gray; }
   body.menu-show {
-    /* overflow: hidden; */
+    overflow-x: hidden;
     /* position: fixed; */
     height: 100%;
     width: 100%; }

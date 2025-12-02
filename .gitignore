@@ -4,3 +4,4 @@ assets/*.fls
 assets/*.log
 assets/*.out
 assets/*.gz
+.DS_Store

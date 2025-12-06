@@ -1,0 +1,10 @@
+name = "NedPham_Resume"
+version = "0.1.0"
+defaultTargets = ["nedpham_resume"]
+
+[[lean_lib]]
+name = "NedPhamResume"
+
+[[lean_exe]]
+name = "nedpham_resume"
+root = "Main"

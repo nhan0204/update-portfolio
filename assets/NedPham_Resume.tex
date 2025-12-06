@@ -1,90 +1,126 @@
 \documentclass[a4paper,10pt]{article}
-\usepackage[margin=0.7in]{geometry}
+
+\usepackage[margin=0.55in]{geometry}
 \usepackage[hidelinks]{hyperref}
 \usepackage{titlesec}
 \usepackage{enumitem}
 \usepackage{parskip}
+
 \setlength{\parindent}{0pt}
-\setlength{\parskip}{4pt}
+\setlength{\parskip}{2pt}
 \pagestyle{empty}
 
-% Section formatting to match Jaleel’s CV
+% More spacing between sections but tighter inside them
+\titlespacing{\section}{0pt}{10pt}{4pt}
 \titleformat{\section}{\large\scshape\raggedright}{}{0em}{}[\titlerule]
+
+% Compact bullet spacing
+\setlist[itemize]{leftmargin=2em, itemsep=1.3pt, topsep=1.8pt}
+
 
 \begin{document}
 
+% ===== HEADER =====
 \begin{center}
-    {\LARGE \scshape Ned Pham} \\[8pt]
-    (+44) 7340028895 \ $|$ \
-    \href{mailto:phamthiennhan0204@gmail.com}{phamthiennhan0204@gmail.com} \ $|$ \ 
-    \href{https://www.linkedin.com/in/thien-nhan-pham-89681827b/}{LinkedIn} \ $|$ \ 
+    {\LARGE \scshape Ned Pham} \\[2pt]
+    (+44) 7340 028 895 \textbar\
+    \href{mailto:phamthiennhan0204@gmail.com}{phamthiennhan0204@gmail.com} \textbar\
+    \href{https://www.linkedin.com/in/thien-nhan-pham-89681827b/}{LinkedIn} \textbar\
     \href{https://nhan0204.github.io/update-portfolio/}{Portfolio}
 \end{center}
-    Third-year Computer Science student with strong \textbf{full-stack} development experience through \textbf{internships} and \textbf{freelance projects}. Passionate about building AI-powered tools, \textbf{aesthetic web applications} and \textbf{intuitive user experiences}.
 
+Third-year Computer Science student with strong \textbf{full-stack} and \textbf{AI} development experience across university projects, hackathons, internships and freelance work. Passionate about sustainable tech, aesthetic web applications and intuitive AI-driven user experiences.
+
+% ===== EDUCATION =====
 \section{Education}
-\textbf{BSc Computer Science}, University of Nottingham \hfill September 2023 -- July 2027 (Expected)\\
+
+\textbf{BSc Computer Science}, University of Nottingham  
+\hfill Sep 2023 -- Jul 2027 (Expected)
+
 Expected Grade: 1:2
-
 \begin{itemize}
-    \item \textbf{Relevant Modules:} Software Engineering Group Project, Developing Maintainable Software, Web Application Development, Artificial Intelligence Methods
-    \item \textbf{Academic Award:} \\Undergraduate Partnership Excellence Award - \href{https://nhan0204.github.io/update-portfolio/assets/UoN_Scholarship.pdf}{\textbf{£5000 from University of Nottingham }} \\ Most Elegant Solution Award -- \href{https://github.com/baoly1309/Tallinn_Hackathon?tab=readme-ov-file}{\textbf{Estonia Enfield Hackathon}} (June 2025)
+    \item \textbf{Modules:} Software Engineering Group Project, Developing Maintainable Software, Web Application Development, AI Methods
+    \item \textbf{Academic Awards:} \\£5000 Undergraduate Partnership Excellence Award; \\ Most Elegant Solution Award – Enfield Hackathon (Estonia, 2025)
 \end{itemize}
 
+% ===== SKILLS =====
 \section{Skills}
-\textbf{Languages:} Python, JavaScript, TypeScript, Java\\
-\textbf{ML/AI Libraries:} PyTorch, TensorFlow, XGBoost, LSTM\\
-\textbf{Frameworks \& Tools:} Next 15, Express, Spring Boot,\\
-\textbf{Automation \& Workflows:} N8N, Airtable, NocoDB\\
-\textbf{Cloud \& Hosting:} AWS, Vercel, Git Lab CI/CD
 
+\textbf{Languages:} Python, JavaScript, TypeScript, Java \\
+\textbf{ML/AI:} PyTorch, TensorFlow, XGBoost, LSTM, Reinforcement Learning \\
+\textbf{Tools:} Next.js 15, Express, Flask, Spring Boot, Babylon.js \\
+\textbf{Automation:} n8n, Airtable, NocoDB, BAML \\
+\textbf{Cloud \& DevOps:} AWS, Azure (SQL, IoT Hub), Vercel, GitLab CI/CD
 
-\section{Relevant Experience}
-\textbf{Software Engineer Intern -- Bayer (Remote, Part-time)} \hfill August 2025 -- Present
+% ===== EXPERIENCE =====
+\section{Experience}
+
+\textbf{Software Engineer Intern — Bayer (Remote)}  
+\hfill Aug 2025 -- Present
 \begin{itemize}
-    \item Found fault in \textbf{codebase-management} suggested alternative solution, prevent future conflict
-    \item Built an content streaming platform [\textbf{\href{https://www.bayercontent.org/vietvinh}{banywhere.content}}] for non-technical users enabling \\ \textbf{54 retailer-partners} to create their own digital marketing media and advertisements efficiently. 
+    \item Analyzed customer requirements and translated workflows into implementable features.
+    \item Assisted with debugging and maintenance across AWS cloud services.
 \end{itemize}
 
-\textbf{Student Software Engineer -- Technigel Consulting (Hybrid, Part-time)} \hfill November 2025 -- Present
+\textbf{Software Engineer Group Project — Technigel Consulting}  
+\hfill Nov 2025 -- Present
 \begin{itemize}
-    \item  Cloud engineering implementing \textbf{Azure SQL Server} for Technigel Consulting backend system.
-    \item Internet of things researching integration with \textbf{Azure IOT for smart home devices} (made by Fujitsu).
+    \item Implemented Azure SQL Database backend for mobile application ecosystem.
+    \item Prototyped Azure IoT Hub integration with Fujitsu smart-home devices.
 \end{itemize}
 
+% ===== PROJECTS =====
 \section{Projects}
-\textbf{Human Recruiting Tool} \hfill June 2025 -- August 2025
+
+\textbf{Pet Feed Smart System — Azure IoT \& Cloud Backend (Technigel)}  
+\hfill Nov 2025 -- Present
 \begin{itemize}
-    \item Developed a low-cost recruitment automation tool using LinkedIn API and Meta’s LLaMA model to help recruiters identify ideal candidates efficiently [\href{https://v0-mini-crm-app-dusky.vercel.app}{\textbf{hrm.tool}}]
+    \item Designed and deployed Azure SQL Server backend supporting mobile apps for smart pet feeders.
+    \item Integrated Azure IoT Hub with Fujitsu hardware for real-time device monitoring.
+    \item Tech: Azure SQL, Azure IoT Hub, TypeScript, React Native  
+          \href{https://github.com/nhan0204/pet-feed-db}{github.com/nhan0204/pet-feed-db}
 \end{itemize}
 
-\textbf{Virtual Receptionist} \hfill March 2025 -- June 2025
+\textbf{CO2 Monitor — Personal Carbon Footprint Tracker}  
+\hfill Sep 2025 -- Dec 2025
 \begin{itemize}
-    \item Created an AI-powered 3D virtual receptionist using Babylon.js and GPT models for service introduction, appointment scheduling, and restaurant reservations [\href{https://ginny.kardtg.com/}{\textbf{ginny.assitant}}]
-    \item Project raised much attention and secured \textbf{1,137.87 USD} of funding and still under growth and development.
+    \item Built Python + TkInter desktop app tracking energy consumption and CO2 emissions.
+    \item Implemented notifications with eco-friendly recommendations.
+    \item Tech: Python, TkInter, Flask, AWS, PyTorch  
+          \href{https://github.com/WAMAAK-200/computer_co2_monitor}{computer\_co2\_monitor}
 \end{itemize}
 
-\textbf{Office Task Automation} \hfill January 2024 -- March 2025
+\textbf{AI for Energy Efficiency — Enfield Hackathon (1st Place)}  
+\hfill Jun 2025
 \begin{itemize}
-    \item Participate in developing spread-sheet automation tool for office workers [\href{https://otomata-pvs.vercel.app//}{\textbf{otomata.pvs}}]
-    \item Boost employees' productivity and saving \textbf{758.58 USD} cost of operating manual tasks for each partner.
+    \item Led a team predicting household energy use in Tallinn, Estonia.
+    \item Trained XGBoost + RL ensemble achieving \textbf{96\% accuracy}.
+    \item Tech: Python, XGBoost, LSTM, RL  
+          \href{https://github.com/baoly1309/Tallinn_Hackathon}{Tallinn\_Hackathon}
 \end{itemize}
 
-\textbf{Informative Stock Browser} \hfill September 2023 -- January 2024
+\textbf{Ginny — 3D AI Virtual Receptionist}  
+\hfill Jun 2024 -- Dec 2024
 \begin{itemize}
-    \item Built a full-featured stock information dashboard allowing users to view company portfolios, financial sectors, market cap, historical dividends, and peer comparisons [\href{https://github.com/nhan0204/StockPage}{\textbf{stock.page.info}}]
+    \item 3D assistant using Babylon.js with real-time animation and lip-sync.
+    \item Integrated GPT-4 via BAML + 11Labs for conversational interactions.  
+          Live: \href{https://ginny.kardtg.com/}{ginny.kardtg.com}
 \end{itemize}
 
-\textbf{Energy Consumption Prediction -- Tallinn Hackathon (Award-Winning)} \hfill June 2025
+\textbf{Banywhere Content — Bayer Internship Project}  
+\hfill Aug 2025 -- Present
 \begin{itemize}
-    \item Trained \textbf{XGBoost with Reinforcement Learning} models achieving \textbf{96\% accuracy} in predicting household energy consumption for the city of Tallinn, Estonia.
-    \item Managing and organzing team workflows, resolving conflict among team-mates and \textbf{contact-diplomacy with professors from University of Nottingham}
+    \item Full-stack Next.js 15 + Express + AWS platform serving \textbf{54 retailer partners}.
+    \item Drag-and-drop content editor to streamline workflows.  
+          Live: \href{https://www.bayercontent.org/vietvinh}{bayercontent.org/vietvinh}
 \end{itemize}
 
+% ===== EXTRA =====
 \section{Additional Information}
+
 \begin{itemize}
-    \item \textbf{Interests:} Indie music, urban street photography (\href{https://www.instagram.com/phamthiennhan0204/}{@instagram}), tech YouTube content creator sharing web dev tips (\href{https://www.youtube.com/@nedpham0204}{@youtube})
-    \item \textbf{Volunteering:} UoN Catholic Society Volunteering - guiding international students to integrate with new community
+    \item \textbf{Interests:} Indie music, street photography (\href{https://www.instagram.com/phamthiennhan0204/}{Instagram}), tech YouTube.
+    \item \textbf{Volunteering:} UoN Catholic Society — supporting international students.
 \end{itemize}
 
 \end{document}

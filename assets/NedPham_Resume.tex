@@ -5,15 +5,16 @@
 \usepackage{titlesec}
 \usepackage{enumitem}
 \usepackage{parskip}
+\usepackage{mathtools}
+\usepackage{amsmath}
 
 \setlength{\parindent}{0pt}
 \setlength{\parskip}{2pt}
 \pagestyle{empty}
 
-% More spacing between sections but tighter inside them
+%% More spacing between sections but tighter inside them
 \titlespacing{\section}{0pt}{10pt}{4pt}
 \titleformat{\section}{\large\scshape\raggedright}{}{0em}{}[\titlerule]
-
 % Compact bullet spacing
 \setlist[itemize]{leftmargin=2em, itemsep=1.3pt, topsep=1.8pt}
 
@@ -24,99 +25,102 @@
 \begin{center}
     {\LARGE \scshape Ned Pham} \\[2pt]
     (+44) 7340 028 895 \textbar\
-    \href{mailto:phamthiennhan0204@gmail.com}{phamthiennhan0204@gmail.com} \textbar\
-    \href{https://www.linkedin.com/in/ned-pham-89681827b/}{LinkedIn} \textbar\
-    \href{https://nhan0204.github.io/update-portfolio/}{Portfolio}
+    \href{mailto:psytp7@nottingham.ac.uk}{psytp7@nottingham.ac.uk} \textbar\
+    \href{https://www.linkedin.com/in/ned-pham-89681827b/}{@linkend} \textbar\
+    \href{https://nhan0204.github.io/update-portfolio/}{@github}
 \end{center}
-
-Third-year Computer Science student with strong \textbf{full-stack} and \textbf{AI} development experience across university projects, hackathons, internships and freelance work. Passionate about sustainable tech, aesthetic web applications and intuitive AI-driven user experiences.
 
 % ===== EDUCATION =====
 \section{Education}
 
-\textbf{BSc Computer Science}, University of Nottingham  
-\hfill Sep 2023 -- Jul 2027 (Expected)
-
-Expected Grade: 1:2
+\textbf{The University of Nottingham}
+\hfill Sep 2023 -- Jul 2027 \\ Expected grade: 1:2
 \begin{itemize}
-    \item \textbf{Modules:} Software Engineering Group Project, Developing Maintainable Software, Web Application Development, AI Methods
     \item \textbf{Academic Awards:} \\£5000 Undergraduate Partnership Excellence Award; \\ Most Elegant Solution Award – Enfield Hackathon (Estonia, 2025)
 \end{itemize}
-
-% ===== SKILLS =====
-\section{Skills}
-
-\textbf{Languages:} Python, JavaScript, TypeScript, Java \\
-\textbf{ML/AI:} PyTorch, TensorFlow, XGBoost, LSTM, Reinforcement Learning \\
-\textbf{Tools:} Next.js 15, Express, Flask, Spring Boot, Babylon.js \\
-\textbf{Automation:} n8n, Airtable, NocoDB, BAML \\
-\textbf{Cloud \& DevOps:} AWS, Azure (SQL, IoT Hub), Vercel, GitLab CI/CD
 
 % ===== EXPERIENCE =====
 \section{Experience}
 
-\textbf{Software Engineer Intern — Bayer (Remote)}  
-\hfill Aug 2025 -- Present
+\textbf{Bayer}
+\hfill Aug 2025 -- Present \\
+Software Engineering Intern
+\hfill Remote
 \begin{itemize}
-    \item Analyzed customer requirements and translated workflows into implementable features.
-    \item Assisted with debugging and maintenance across AWS cloud services.
+    \item Customers' requirements study - planning user workflow and breaking down into applicable features
+    \item Researching frameworks and essential technologies that can utilize into the project
+    \item Rapid prototype using Next 15 actualize customers' vision into real product
+    \item Optimizing cost for third-party tools, services and cloud instances
+    \item Contribute in upgrading backend-system by migrating light-weight Airtable into AWS self-hosted NocoDB instance
+    \item Participate in maintainance process including debugging, spotting errors and false behaviours in AWS cloud service
 \end{itemize}
 
-\textbf{Software Engineer Group Project — Technigel Consulting}  
-\hfill Nov 2025 -- Present
+\textbf{Technigel Consulting Limted}
+\hfill Nov 2025 -- Present \\
+Software Engineering Group Project
+\hfill Nottingham
 \begin{itemize}
-    \item Implemented Azure SQL Database backend for mobile application ecosystem.
-    \item Prototyped Azure IoT Hub integration with Fujitsu smart-home devices.
+    \item Cloud engineering implementing Azure SQL Server as backend for mobile applications
+    \item IOT researching integration with Azure IOT for smart home device made by Fujitsu
 \end{itemize}
 
 % ===== PROJECTS =====
 \section{Projects}
-
-\textbf{Pet Feed Smart System — Azure IoT \& Cloud Backend (Technigel)}  
-\hfill Nov 2025 -- Present
+\textbf{Pet Feed Smart System} \(|\) Azure SQL, Azure IoT Hub, TypeScript, React Native
+\hfill Nov. 2025 – Present
 \begin{itemize}
-    \item Designed and deployed Azure SQL Server backend supporting mobile apps for smart pet feeders.
-    \item Integrated Azure IoT Hub with Fujitsu hardware for real-time device monitoring.
-    \item Tech: Azure SQL, Azure IoT Hub, TypeScript, React Native  
-          \textbf{\href{https://github.com/nhan0204/pet-feed-db}{github.com/nhan0204/pet-feed-db}}
+\item Designed and deployed server backend supporting mobile apps for smart pet feeders.
+\item Integrated Azure IoT Hub with Fujitsu hardware for real-time device monitoring.
+\end{itemize}
+\hfill{\small\textbf{[\href{https://github.com/nhan0204/pet-feed-db}{github.com/pet-feed-db}}]}
+
+\textbf{Banywhere Content} \(|\) Next.js 15, Express, AWS
+\hfill Aug. 2025 – Sep. 2025
+\begin{itemize}
+\item Build full-stack streaming and content customization platform serving 54 retailer partners.
+\item Engaging non-technical users with drag-and-drop user interface .
+\end{itemize}
+\hfill{\small\textbf{[\href{https://www.bayercontent.org/vietvinh}{banywhere.content}]}}
+
+\textbf{CO2 Monitor} \(|\) Python, TkInter, Flask, AWS, PyTorch
+\hfill Nov. 2025 – Present
+\begin{itemize}
+\item Built Python + TkInter desktop app tracking energy consumption and CO2 emissions.
+\item Implemented notifications with eco-friendly recommendations.
+\end{itemize}
+\hfill{\small\textbf{[\href{https://github.com/WAMAAK-200/computer_co2_monitor}{computer\_co2\_monitor}]}}
+
+
+\textbf{Timeseries-Forecast Model for Energy Efficiency} \(|\) Python, XGBoost, LSTM, RL
+\hfill April. 2025 - June. 2025
+\begin{itemize}
+\item Lead a team predicting household energy use in Tallinn, Estonia.
+\item Trained XGBoost + RL ensemble achieving 96\% accuracy.
+\end{itemize}
+\hfill{\small\textbf{[\href{https://github.com/baoly1309/Tallinn_Hackathon}{Tallinn\_Hackathon}]}}
+
+
+\textbf{3D Virtual Receptionist} \(|\) Babylon.js, BAML, 11Labs, GPT-4
+\hfill Dec. 2024 – April. 2025
+\begin{itemize}
+\item 3D assistant using Babylon.js with real-time animation and lip-sync.
+\item Integrated GPT-4 via BAML + 11Labs for conversational interactions.
 \end{itemize}
 
-\textbf{CO2 Monitor — Personal Carbon Footprint Tracker}  
-\hfill Sep 2025 -- Dec 2025
-\begin{itemize}
-    \item Built Python + TkInter desktop app tracking energy consumption and CO2 emissions.
-    \item Implemented notifications with eco-friendly recommendations.
-    \item Tech: Python, TkInter, Flask, AWS, PyTorch  
-          \textbf{\href{https://github.com/WAMAAK-200/computer_co2_monitor}{computer\_co2\_monitor}}
-\end{itemize}
+% ===== SKILLS =====
+\section{Skills}
+Languages: Python, JavaScript, TypeScript, Java
 
-\textbf{AI for Energy Efficiency — Enfield Hackathon (1st Place)}  
-\hfill Jun 2025
-\begin{itemize}
-    \item Led a team predicting household energy use in Tallinn, Estonia.
-    \item Trained XGBoost + RL ensemble achieving \textbf{96\% accuracy}.
-    \item Tech: Python, XGBoost, LSTM, RL  
-          \textbf{\href{https://github.com/baoly1309/Tallinn_Hackathon}{Tallinn\_Hackathon}}
-\end{itemize}
+ML/AI: PyTorch, TensorFlow, XGBoost, LSTM, Reinforcement Learning
 
-\textbf{Ginny — 3D AI Virtual Receptionist}  
-\hfill Jun 2024 -- Dec 2024
-\begin{itemize}
-    \item 3D assistant using Babylon.js with real-time animation and lip-sync.
-    \item Integrated GPT-4 via BAML + 11Labs for conversational interactions.  
-          Live: \textbf{\href{https://ginny.kardtg.com/}{ginny.kardtg.com}}
-\end{itemize}
+Tools: Next.js 15, Express, Flask, Spring Boot, Babylon.js
 
-\textbf{Banywhere Content — Bayer Internship Project}  
-\hfill Aug 2025 -- Present
-\begin{itemize}
-    \item Full-stack Next.js 15 + Express + AWS platform serving \textbf{54 retailer partners}.
-    \item Drag-and-drop content editor to streamline workflows.  
-          Live: \textbf{\href{https://www.bayercontent.org/vietvinh}{bayercontent.org/vietvinh}}
-\end{itemize}
+Automation: n8n, Airtable, NocoDB, BAML
+
+Cloud \& DevOps: AWS, Azure (SQL, IoT Hub), Vercel, GitLab CI/CD
 
 % ===== EXTRA =====
-\section{Additional Information}
+\section{Extracurricular}
 
 \begin{itemize}
     \item \textbf{Interests:} Indie music, street photography (\href{https://www.instagram.com/phamthiennhan0204/}{Instagram}), tech YouTube.

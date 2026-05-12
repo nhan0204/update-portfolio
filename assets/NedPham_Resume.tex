@@ -7,16 +7,15 @@
 \usepackage{parskip}
 \usepackage{mathtools}
 \usepackage{amsmath}
+\usepackage{xcolor}
 
 \setlength{\parindent}{0pt}
-\setlength{\parskip}{0.8pt}
+\setlength{\parskip}{0.5pt}
 \pagestyle{empty}
 
-%% More spacing between sections but tighter inside them
-\titlespacing{\section}{0pt}{10pt}{4pt}
+\titlespacing{\section}{0pt}{7pt}{3pt}
 \titleformat{\section}{\large\scshape\raggedright}{}{0em}{}[\titlerule]
-% Compact bullet spacing
-\setlist[itemize]{leftmargin=2em, itemsep=1pt, topsep=1pt}
+\setlist[itemize]{leftmargin=2em, itemsep=0.5pt, topsep=0.5pt}
 
 
 \begin{document}
@@ -26,37 +25,41 @@
     {\LARGE \scshape Ned Pham} \\[1pt]
     (+44) 7340 028 895 \textbar\
     \href{mailto:psytp7@nottingham.ac.uk}{psytp7@nottingham.ac.uk} \textbar\
-    \href{https://www.linkedin.com/in/ned-pham-89681827b/}{@linkend} \textbar\
-    \href{https://nhan0204.github.io/update-portfolio/}{@github}
+    \href{https://www.linkedin.com/in/ned-pham-89681827b/}{linkedin.com/in/ned-pham-89681827b} \textbar\
+    \href{https://github.com/nhan0204}{github.com/nhan0204} \textbar\
+    \href{https://nhan0204.github.io/update-portfolio/}{nhan0204.github.io/update-portfolio}
 \end{center}
 
 % ===== EDUCATION =====
 \section{Education}
 
 \textbf{The University of Nottingham}
-\hfill Sep 2023 -- Jul 2027 \\ Expected grade: 1:2
+\hfill Sep 2023 -- Jul 2027 \\ Expected grade: 1:2 \textbar\
+\hfill\textbf{Awards:}
 \begin{itemize}
-    \item \textbf{Academic Awards:} \\£5000 Undergraduate Partnership Excellence Award; \\ Most Elegant Solution Award – Enfield Hackathon (Estonia, 2025)
+    \item £5000 \href{https://nhan0204.github.io/update-portfolio/assets/University%20of%20Nottingham%20Undergraduate%20Partnership%20Excellence%20Award%202025:26.pdf}{Undergraduate Partnership Excellence Award}
+    \item Most Elegant Solution Award -- Enfield Hackathon (Estonia, 2025)
 \end{itemize}
 
 % ===== EXPERIENCE =====
 \section{Experience}
-\textbf{University of Nottingham Faculty of Engineering}
-\hfill June. 2024 - Present \\
-Artifical Intelligence Research
+
+\textbf{Rolls-Royce UTC in Manufacturing and On-Wing Technology}
+\hfill Feb 2026 -- Present \\
+Robotic Intern
 \hfill Nottingham
 \begin{itemize}
-\item Studying applications of Machine Learning in Green Sustainable Energy domain
-\item Communication - diplomacy with the professors from University of Nottingham
+    \item Developed physics-based simulation to model tendon-driven robot mechanics \href{https://www.rolls-royce.com/media/our-stories/discover/2019/meet-the-robots.aspx}{\textbf{(COBRA)}}, supporting research into autonomous navigation through inaccessible engine cavities without disassembly
+    \item Investigated rope-friction and force-transmission dynamics within the tendon actuation chain, informing design constraints for on-wing inspection engines
 \end{itemize}
 
-\textbf{Technigel Consulting Limted}
-\hfill Nov 2025 -- March 2026 \\
-Software Engineering Group Project
-\hfill Nottingham - Hybrid
+\textbf{Faculty of Science, University of Nottingham}
+\hfill Jun 2024 -- Present \\
+Artificial Intelligence Research
+\hfill Nottingham
 \begin{itemize}
-    \item Cloud engineering implementing Azure SQL Server as backend for mobile applications
-    \item IOT researching integration with Azure IOT for smart home device made by Fujitsu
+    \item Developed and evaluated PyTorch/TensorFlow models for renewable energy forecasting; documented model performance and benchmarked accuracy improvements across experimental configurations
+    \item Led international research collaboration with faculty advisors and Vietnam National University, coordinating data preprocessing pipelines and cross-team model evaluation
 \end{itemize}
 
 \textbf{Bayer}
@@ -64,74 +67,78 @@ Software Engineering Group Project
 Software Engineering Intern
 \hfill Remote
 \begin{itemize}
-    \item Rapid prototype using Next 15 actualize customers' vision into interactable products
-    \item Contribute in upgrading backend-system by migrating light-weight Airtable into AWS self-hosted NocoDB instance
-    \item Participate in maintainance process including debugging, spotting errors and false behaviours in AWS cloud service
+    \item Built n8n automation workflows integrating 5+ internal REST APIs, eliminating manual data-entry overhead and reducing processing time across cross-functional teams
+    \item Scripted zero-downtime database migration from Airtable to AWS-hosted NocoDB via API integration, eliminating recurring SaaS licensing costs
+    \item Delivered AI-assisted rapid prototyping (Vercel v0, Next.js 15) to accelerate feature delivery
+    \item Debugged critical bugs in AWS cloud services during maintenance
+\end{itemize}
+
+\textbf{Technigel Consulting Limited}
+\hfill Nov 2025 -- Feb 2026 \\
+Software Engineering Group Project
+\hfill Nottingham -- Hybrid
+\begin{itemize}
+    \item Designed Azure SQL Server backend and deployed IoT telemetry pipeline integrating Azure IoT Hub with Fujitsu smart home devices for real-time device monitoring
 \end{itemize}
 
 % ===== PROJECTS =====
 \section{Projects}
-\textbf{Reinforcement Learning Gradient Boosting - WCCI} \(|\) TensorFlow, Pytorch
-\hfill September. 2025 – Present
-\begin{itemize}
-\item Organzing and planning research workflow towards publishing paper in WCCI 2026 conference
-\item Experimenting combining Reinforcement Learning with Gradient Boosting Decision Tree model
-\item Analyzing and comparing the performance of RL-GBDT model versus traditional GBDT model on different datasets
-\end{itemize}
-\hfill{\small\textbf{[\href{https://attend.ieee.org/wcci-2026/}{WCCI-2026}]}}
 
-\textbf{Desktop Carbon Tracker} \(|\) Python, TkInter, Flask, AWS, PyTorch
-\hfill May. 2025 – September. 2025
+\textbf{\href{https://arxiv.org/abs/2604.15555}{IEEE ISBI 2026 Long-Tailed Chest X-Ray Classification}} \(|\) ConvNeXt, MoE, PyTorch
+\hfill Dec 2025 -- Mar 2026
 \begin{itemize}
-\item Studying the relation of personal devices energy consumption versus the carbondioxide emission
-\item Implementing and architecturing carbon foot print tracking into hardware devices
-\item Developing end-product widget that monitoring users' ussage and notification when carbon rate exceeded threshold
+    \item Represented Vietnam National University Ho Chi Minh City; developed framework combining ConvNeXt backbone with Mixture of Experts (MoE) for multi-label classification
+    \item Achieved mAP of 0.4599 on CXR-LXT test set, addressing long-tail distribution and label co-occurrence challenges
 \end{itemize}
-\hfill{\small\textbf{[\href{https://github.com/WAMAAK-200/computer_co2_monitor}{computer\_co2\_monitor}]}}
 
+\textbf{\href{https://github.com/baoly1309/Tallinn_Hackathon}{Predicting Energy Consumption of Households in Estonia}} \(|\) Python, XGBoost, LSTM, RL
+\hfill Dec 2024 -- May 2025
+\begin{itemize}
+    \item Led a team of Data Science students from Viet Nam National University; won \textbf{Most Elegant Solution Award} at Enfield Hackathon 2025 (Estonia)
+    \item Researched and implemented time-series algorithms; trained Gradient Boosting model combined with Reinforcement Learning for energy consumption forecasting
+\end{itemize}
 
-\textbf{Timeseries-Forecast Model for Energy Efficiency} \(|\) Python, XGBoost, LSTM, RL
-\hfill December. 2024 - May. 2025
+\textbf{\href{https://github.com/WAMAAK-200/computer_co2_monitor}{Tracking Carbon Footprint from Personal Devices}}
+\hfill May 2025 -- Dec 2025
 \begin{itemize}
-\item Lead a team of Data Science enthusiast students from Viet Nam National University
-\item Organized team workflow, ploting milestone and conflict resolve
-\item Researching implementing different Time-Series algorithms utilize to forecast energy consumption
-\item Trained and obtained a generalize Gradient Boost Model, combine with Reinforcement Learning
+    \item Researched and quantified the correlation between personal device usage patterns and CO$_2$ output, informing threshold-based alert logic
+    \item Implemented carbon footprint tracking architecture into hardware devices
+    \item Developed end-product widget monitoring users' usage and sending notifications when carbon rate exceeded threshold
 \end{itemize}
-\hfill{\small\textbf{[\href{https://github.com/baoly1309/Tallinn_Hackathon}{Tallinn\_Hackathon}]}}
 
-\textbf{IOT Smarthome Device} \(|\) Azure SQL, Azure IoT Hub, TypeScript, React Native
-\hfill Nov. 2025 – Present
+\textbf{\href{https://github.com/NedPham/Virtual-Assistant}{Virtual Assistant with Next.js and GPT Model}} \(|\) Next.js, TypeScript, Babylon.js, GPT, 11Labs
+\hfill Jun 2024 -- Dec 2024
 \begin{itemize}
-\item Designed and deployed server backend supporting mobile apps for smart pet feeders.
-\item Integrated Azure IoT Hub with Fujitsu hardware for real-time device monitoring.
+    \item Built AI-powered virtual receptionist with 3D avatar (Babylon.js, lip-sync) and GPT-backed conversation for scheduling and booking
+    \item Integrated BAML for structured data extraction from user input; implemented speech-to-text and text-to-speech via 11Labs SDK
 \end{itemize}
-\textbf{Banywhere Content} \(|\) Next.js 15, Express, AWS
-\hfill Aug. 2025 – Sep. 2025
-\begin{itemize}
-\item Build full-stack streaming and content customization platform serving 54 retailer partners.
-\item Engaging non-technical users with minimal learning curve via drag-and-drop interface.
-\item Leverage our partners' digital-marketing by implementing cross-social-media sharing feature.
-\end{itemize}
-\hfill{\small\textbf{[\href{https://www.bayercontent.org/vietvinh}{banywhere.content}]}}
+
 
 % ===== SKILLS =====
 \section{Skills}
-Languages: Python, JavaScript, TypeScript, Java
-
 ML/AI: PyTorch, TensorFlow, XGBoost, LSTM, Reinforcement Learning
+
+Data: pandas, NumPy, scikit-learn, data preprocessing, REST API integration
+
+Automation: n8n (workflow automation), Airtable, NocoDB, BAML
+
+Languages: Python, JavaScript, TypeScript, Java
 
 Tools: Next.js 15, Express, Flask, Spring Boot, Babylon.js
 
-Automation: n8n, Airtable, NocoDB, BAML
-
 Cloud \& DevOps: AWS, Azure (SQL, IoT Hub), Vercel, GitLab CI/CD
 
-% ===== EXTRA =====
-\section{Extracurricular}
+% % ===== EXTRACURRICULAR =====
+% \section{Extracurricular}
 
-\begin{itemize}
-    \item \textbf{Volunteering:} UoN Catholic Society — supporting international students.
-\end{itemize}
+% \textbf{Nottingham Cathedral}
+% \hfill Dec 2025 -- Jan 2026 \\
+% Student Volunteer
+% \hfill Nottingham, England, United Kingdom
+% \begin{itemize}
+%     \item Aid international students integrating to new community
+%     \item Support associate workers in maintaining facilities
+% \end{itemize}
+
 
 \end{document}
